@@ -1,0 +1,53 @@
+# ---- General ----
+.DS_Store
+*.log
+*.tmp
+*.swp
+*.bak
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.env/
+.venv/
+venv/
+.envrc
+.cache/
+.mypy_cache/
+.pytest_cache/
+.tox/
+coverage.xml
+htmlcov/
+dist/
+build/
+
+# ---- Go ----
+# Go build output
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Module cache & binaries
+bin/
+pkg/
+*.prof
+
+# ---- Protobuf / gRPC ----
+# Generated Python files
+*_pb2.py
+*_pb2_grpc.py
+
+# Generated Go files
+*_pb.go
+*_grpc.pb._*
+
+#ignore protoc
+protoc/

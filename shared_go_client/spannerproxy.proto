@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package spannerproxy;
+
+option go_package = "./spannerproxy";
+
+service SpannerProxy {
+  rpc ExecuteSql(ExecuteSqlRequest) returns (ExecuteSqlResponse);
+}
+
+message ExecuteSqlRequest {
+  string sql = 1;
+}
+
+message Row {
+  repeated string values = 1;
+}
+
+message ExecuteSqlResponse {
+  repeated Row rows = 1;
+}
